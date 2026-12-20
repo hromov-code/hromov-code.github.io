@@ -1,1 +1,1 @@
-# AdMob publisher line will be added here
+google.com, pub-2425814014870300, DIRECT, f08c47fec0942fa0
